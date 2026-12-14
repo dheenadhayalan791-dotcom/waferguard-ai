@@ -1,0 +1,9 @@
+node_modules/
+dist/
+__pycache__/
+.venv/
+.env
+backend/data/
+backend/models/*.h5
+backend/models/*.pt
+!backend/models/wafer_cnn_model.pt

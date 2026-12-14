@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-slate-950 text-slate-200 antialiased; }
+.circuit {
+  background-image: linear-gradient(rgba(34,211,238,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34,211,238,.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+@layer components {
+  .card { @apply rounded-xl border border-white/10 bg-white/5 p-5 backdrop-blur; }
+  .btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-cyan-500 text-slate-950 hover:bg-cyan-400; }
+  .btn-ghost { @apply border border-white/15 text-slate-200 hover:bg-white/10; }
+  .h-page { @apply text-2xl font-semibold text-white sm:text-3xl; }
+}
